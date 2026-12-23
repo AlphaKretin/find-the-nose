@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="FindTheNose.Core/FindTheNose.Core.csproj" />
+  <Project Path="FindTheNose.Tests/FindTheNose.Tests.csproj" />
+  <Project Path="FindTheNose/FindTheNose.csproj" />
+</Solution>

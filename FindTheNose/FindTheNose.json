@@ -1,0 +1,9 @@
+{
+    "Author": "LunaFlare",
+    "Name": "Find the Nose",
+    "Punchline": "Marks the quests that unlock the Moogle allied society in blue.",
+    "Description": "Marks the Mogleo quest chain required to unlock the Moogle allied society as feature quests on the map and overworld.",
+    "ApplicableVersion": "any",
+    "Tags": ["quest", "moogle", "allied society", "beast tribe", "map"]
+}
+
